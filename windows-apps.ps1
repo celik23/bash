@@ -106,6 +106,7 @@ If ($architecture -eq 64) {
 	Install-Winget Brave.Brave
 	Install-Winget Mozilla.Firefox
 	Install-Winget Google.Chrome
+	Install-Winget Google.ChromeRemoteDesktopHost
 	Install-Winget 9NKSQGP7F2NH #WhatsApp
 
 	# Synchronize time dual booting linux, hackintosh or windows
