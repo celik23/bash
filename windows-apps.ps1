@@ -13,6 +13,7 @@ Date	: 16-01-2016,10-07-2026 H. Celik
 set-executionpolicy -executionpolicy ByPass
 #>
 
+# syntax: winget install --id <packageid> -e 
 function Install-Winget {
     param(
         [Parameter(Mandatory)]
